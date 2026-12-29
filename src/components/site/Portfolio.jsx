@@ -49,7 +49,7 @@ const PHOTOS = [
   "porta 001.jpg",
   "781e57a5-43ec-47f8-99ad-1330d8bec17e_metadata_removed.jpg",
 ];
-];
+
 
 export const Portfolio = () => {
   const [selected, setSelected] = useState(null);
