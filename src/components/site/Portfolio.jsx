@@ -44,6 +44,11 @@ const PHOTOS = [
   "WhatsApp Image 2026-12-28 at 11.18.18 (3).jpeg",
   "WhatsApp Image 2026-12-28 at 11.18.18.jpeg",
   "WhatsApp Image 2026-12-28 at 11.18.19.jpeg",
+   "cerca 001.jpg",
+  "porta 000.jpg",
+  "porta 001.jpg",
+  "781e57a5-43ec-47f8-99ad-1330d8bec17e_metadata_removed.jpg",
+];
 ];
 
 export const Portfolio = () => {
